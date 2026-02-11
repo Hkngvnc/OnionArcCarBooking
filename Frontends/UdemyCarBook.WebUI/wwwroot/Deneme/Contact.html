@@ -1,0 +1,265 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>İletişim - Selen Tümkaya Diyetisyen</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19e619",
+                        "primary-dark": "#12c712",
+                        "background-light": "#fafbf8", /* Adjusted to be slightly warmer/creamier */
+                        "background-dark": "#112111",
+                        "surface": "#ffffff",
+                        "surface-dark": "#1a2e1a",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "soft": "0 4px 20px -2px rgba(25, 230, 25, 0.05), 0 0 10px -2px rgba(0, 0, 0, 0.02)",
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light text-[#0e1b0e] overflow-x-hidden relative">
+    <!-- Top Navbar -->
+    <header class="sticky top-0 z-50 w-full bg-background-light/95 backdrop-blur-sm border-b border-[#e7f3e7]">
+        <div class="px-4 sm:px-10 py-4 flex items-center justify-between max-w-[1280px] mx-auto">
+            <div class="flex items-center gap-3">
+                <div class="size-8 text-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-3xl icon-filled">nutrition</span>
+                </div>
+                <h2 class="text-[#0e1b0e] text-xl font-bold tracking-tight">Selen Tümkaya</h2>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-[#0e1b0e]/80 hover:text-primary transition-colors text-sm font-medium" href="#">Anasayfa</a>
+                <a class="text-[#0e1b0e]/80 hover:text-primary transition-colors text-sm font-medium" href="#">Hakkımda</a>
+                <a class="text-[#0e1b0e]/80 hover:text-primary transition-colors text-sm font-medium" href="#">Hizmetler</a>
+                <a class="text-[#0e1b0e]/80 hover:text-primary transition-colors text-sm font-medium" href="#">Blog</a>
+                <a class="text-primary font-bold text-sm" href="#">İletişim</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button class="hidden sm:flex bg-primary hover:bg-primary-dark transition-colors text-[#0e1b0e] px-5 py-2.5 rounded-lg text-sm font-bold items-center gap-2">
+                    <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+                    <span>Randevu Al</span>
+                </button>
+                <button class="md:hidden p-2 text-[#0e1b0e]">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="flex flex-col items-center w-full pb-20">
+        <!-- Page Header -->
+        <section class="w-full max-w-[1280px] px-4 sm:px-10 py-12 sm:py-16 text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-[#0e1b0e] tracking-tight mb-4">
+                İletişime Geçin
+            </h1>
+            <p class="text-lg text-[#0e1b0e]/70 max-w-2xl mx-auto font-medium">
+                Sağlıklı bir yaşama ilk adımı atın. Sizin için en uygun beslenme programını birlikte oluşturalım.
+            </p>
+        </section>
+        <!-- Main Content Grid -->
+        <div class="w-full max-w-[1280px] px-4 sm:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+            <!-- Left Column: Contact Info & Map -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+                <!-- Contact Cards -->
+                <div class="bg-surface rounded-xl p-6 shadow-soft border border-[#e7f3e7] flex items-start gap-4">
+                    <div class="bg-primary/10 p-3 rounded-lg text-primary-dark shrink-0">
+                        <span class="material-symbols-outlined icon-filled">call</span>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#0e1b0e] text-lg">Telefon</h3>
+                        <p class="text-[#0e1b0e]/70 text-sm mt-1">Hafta içi 09:00 - 18:00</p>
+                        <a class="block text-primary-dark font-semibold mt-2 hover:underline text-lg" href="tel:+902125550123">+90 212 555 01 23</a>
+                    </div>
+                </div>
+                <div class="bg-surface rounded-xl p-6 shadow-soft border border-[#e7f3e7] flex items-start gap-4">
+                    <div class="bg-primary/10 p-3 rounded-lg text-primary-dark shrink-0">
+                        <span class="material-symbols-outlined icon-filled">mail</span>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#0e1b0e] text-lg">E-posta</h3>
+                        <p class="text-[#0e1b0e]/70 text-sm mt-1">Sorularınız için bize yazın</p>
+                        <a class="block text-primary-dark font-semibold mt-2 hover:underline text-lg" href="mailto:info@selentumkaya.com">info@selentumkaya.com</a>
+                    </div>
+                </div>
+                <div class="bg-surface rounded-xl p-6 shadow-soft border border-[#e7f3e7] flex items-start gap-4">
+                    <div class="bg-primary/10 p-3 rounded-lg text-primary-dark shrink-0">
+                        <span class="material-symbols-outlined icon-filled">location_on</span>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#0e1b0e] text-lg">Adres</h3>
+                        <p class="text-[#0e1b0e]/70 text-sm mt-1 leading-relaxed">
+                            Teşvikiye Mah. Vali Konağı Cad. No: 12/4<br />Nişantaşı, Şişli / İstanbul
+                        </p>
+                        <a class="inline-flex items-center gap-1 text-primary-dark text-sm font-bold mt-3 hover:underline" href="#">
+                            Yol Tarifi Al
+                            <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Map Widget -->
+                <div class="w-full aspect-[4/3] rounded-xl overflow-hidden shadow-soft border border-[#e7f3e7] relative group mt-2">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Map view of Nişantaşı district in Istanbul showing streets and buildings" data-location="Istanbul, Turkey" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC8E5on8IhqZ2ByabtX5QSzFnTcBiOHEjuBh7IHK2Rsre5I8VQOMsD5ApYr6dqAQRbOJSm8Dj6yPuYgXqzTgScd6oRL1IXLZIu355HFju0Dh43wpubSUhXluvFdjN71rhAIJWBoRiTZm7rCZGWIaRIwSGbDT_K-1-iFQWQFyJnYJL2Fp75f4_qnFpH6wefkyGsciVxm6xJAPeg9uT2Bzdr5ncW3hXJ-tf-INpU4ed5B28OI09GytNPLvpIB3jHRXs7KDFw_6c638Ro');">
+                    </div>
+                    <div class="absolute inset-0 bg-black/10 pointer-events-none"></div>
+                    <div class="absolute bottom-4 left-4 bg-white/90 backdrop-blur px-3 py-1.5 rounded-lg text-xs font-bold shadow-sm">
+                        Nişantaşı Kliniği
+                    </div>
+                </div>
+            </div>
+            <!-- Right Column: Appointment Form -->
+            <div class="lg:col-span-7">
+                <div class="bg-surface rounded-2xl p-6 sm:p-8 lg:p-10 shadow-soft border border-[#e7f3e7] h-full flex flex-col justify-center">
+                    <h2 class="text-2xl font-bold text-[#0e1b0e] mb-2">Randevu Talep Formu</h2>
+                    <p class="text-[#0e1b0e]/60 mb-8">Formu doldurun, sizi en kısa sürede arayalım.</p>
+                    <form class="flex flex-col gap-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-bold text-[#0e1b0e]" for="fullname">Ad Soyad</label>
+                                <input class="h-12 w-full rounded-lg border border-gray-200 bg-[#f8fcf8] px-4 text-[#0e1b0e] placeholder:text-[#0e1b0e]/40 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="fullname" placeholder="Adınız ve Soyadınız" type="text" />
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-bold text-[#0e1b0e]" for="phone">Telefon</label>
+                                <input class="h-12 w-full rounded-lg border border-gray-200 bg-[#f8fcf8] px-4 text-[#0e1b0e] placeholder:text-[#0e1b0e]/40 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="phone" placeholder="05XX XXX XX XX" type="tel" />
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-sm font-bold text-[#0e1b0e]" for="email">E-posta</label>
+                            <input class="h-12 w-full rounded-lg border border-gray-200 bg-[#f8fcf8] px-4 text-[#0e1b0e] placeholder:text-[#0e1b0e]/40 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="email" placeholder="ornek@email.com" type="email" />
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-sm font-bold text-[#0e1b0e]" for="service">Hizmet Türü</label>
+                            <div class="relative">
+                                <select class="h-12 w-full appearance-none rounded-lg border border-gray-200 bg-[#f8fcf8] px-4 text-[#0e1b0e] focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="service">
+                                    <option disabled="" selected="" value="">Hizmet seçiniz</option>
+                                    <option value="weight-loss">Kilo Verme / Zayıflama</option>
+                                    <option value="weight-gain">Kilo Alma</option>
+                                    <option value="sports">Sporcu Beslenmesi</option>
+                                    <option value="clinical">Hastalıklarda Beslenme</option>
+                                    <option value="online">Online Diyet</option>
+                                </select>
+                                <div class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[#0e1b0e]/50">
+                                    <span class="material-symbols-outlined">expand_more</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-sm font-bold text-[#0e1b0e]" for="message">Mesajınız</label>
+<textarea class="w-full resize-none rounded-lg border border-gray-200 bg-[#f8fcf8] p-4 text-[#0e1b0e] placeholder:text-[#0e1b0e]/40 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="message" placeholder="Beslenme hedeflerinizden kısaca bahsedebilirsiniz..." rows="4"></textarea>
+                        </div>
+                        <div class="flex items-center gap-3 py-2">
+                            <input class="size-5 rounded border-gray-300 text-primary focus:ring-primary" id="kvkk" type="checkbox" />
+                            <label class="text-sm text-[#0e1b0e]/70 cursor-pointer" for="kvkk">
+                                <a class="underline hover:text-primary" href="#">KVKK Aydınlatma Metni</a>'ni okudum ve onaylıyorum.
+                            </label>
+                        </div>
+                        <button class="mt-2 h-12 w-full rounded-lg bg-primary hover:bg-primary-dark text-[#0e1b0e] font-bold text-base transition-colors shadow-lg shadow-primary/20 flex items-center justify-center gap-2" type="button">
+                            <span>Gönder</span>
+                            <span class="material-symbols-outlined text-[20px]">send</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- Instagram Feed Integration -->
+        <section class="w-full max-w-[1280px] px-4 sm:px-10 mt-20 sm:mt-24">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-8">
+                <div>
+                    <h2 class="text-2xl font-bold text-[#0e1b0e]">Instagram'da Takip Edin</h2>
+                    <p class="text-[#0e1b0e]/60 text-sm mt-1">Güncel sağlıklı yaşam tüyoları için: <span class="font-bold text-primary-dark">@dyt.selentumkaya</span></p>
+                </div>
+                <a class="flex items-center gap-2 px-4 py-2 rounded-full border border-gray-200 bg-white hover:bg-gray-50 text-sm font-bold transition-colors" href="#">
+                    <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+                    Profili Görüntüle
+                </a>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square rounded-xl overflow-hidden bg-gray-100 group relative cursor-pointer">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Top down view of a healthy salad bowl with avocado, greens, and eggs" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6AAYlgPNGEiV5Xh23BbcHR2oejiw7dQI103iqzVodgePeqGQR7-HeJUmekXwOzCMecRm-9TGVGFXL_SLZSo3QPJF3dx1TfPoza6sTnGqPLWEtuUMS9LXf_9i_Wb7H8IR-tyTKEcPgyMWw2cbvC-cAYZOwiRkSIHDT3WGrj3SJZDzjcxsJdoaridl8r5hRa1KdrqJi0Su92Sj2KFeTS-ZUVWT7ZjREZI-sQJGdn5Av_Sb3e528QfZNLZk7mfGb9yAAoup6lOfzEF0');">
+                    </div>
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <span class="material-symbols-outlined text-white opacity-0 group-hover:opacity-100 transition-opacity text-3xl">favorite</span>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-xl overflow-hidden bg-gray-100 group relative cursor-pointer">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Healthy breakfast spread on a white table with fruits and toast" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSojXfnhly-DteTxigOfVGcMkFaqH_9yZdRoRC0su6hqSqkOr3-7lBpV0atqCp5wj0LJBBTxGOUYOKBq37DDX2NPVRKcV--DG1JrZmaAGdR6840tKh2y1Jr7JeNA8hMnpQUVvsc9oV-w4DJUZIrNSVg5g5QKPsNqTeupajUl6QAt9tcmUXolMbkmZqzqCoYCTlkpRkkPfHbGgHAcnftEkDkEzFW6JwxquCrWw8dRkAYeMIvS6-KhorAAx7KRW9Z1cESX3GdWzWjts');">
+                    </div>
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <span class="material-symbols-outlined text-white opacity-0 group-hover:opacity-100 transition-opacity text-3xl">favorite</span>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-xl overflow-hidden bg-gray-100 group relative cursor-pointer">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Bowl of fresh green vegetables and healthy grains" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBLToUrFv0wOYLEyj72831nL0fQxrSdJ0yprhW1tE8RRzOEof1RWVHP237jd0QVLHYRxJYMPE0JeaJpOPLLCMuvHtX-PQLoFjUuQdhmPQekzo2PB9nts5ObV44M6K1qWLJZGbl_hcnf5oJA71FNHZkm0dgo0k3IIEAFtaCAV8Mq9ZpPP8uMOR51dsj-PHGkKcsIvroEkMt3EcPvBzTmyx3Hw8Z9l6Ql9bGhYRZg75jQ7ZnhQpL3KD9_Rj33WVmU2yV8xbcug-jh9uE');">
+                    </div>
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <span class="material-symbols-outlined text-white opacity-0 group-hover:opacity-100 transition-opacity text-3xl">favorite</span>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-xl overflow-hidden bg-gray-100 group relative cursor-pointer">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Woman doing yoga exercise on a mat in a bright living room" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAoMQ2yhx1M2R9LS_vmwOpyjlQA7IAK7zYIGQKoieXos5jayi9daHWRt_3-LhKZFaCKkdifro7Xne0IlUfd6EBgXx8qP1LK7lTF4KEc2HFoGrs7zbEKA4wYvaDyj-JkznEuAThvuGVp9sOL1kCeLRBXbB1JRviuC_Av2v1JwDwbq7wWJoGGea7ezAFPJIOFF-GkkWIeDblrYUerXYIko__tge9BuNF1UCQIhd2a31vQDlNh_d2tJKtAKRrLNE1vwQUbVPbsjlCPViM');">
+                    </div>
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <span class="material-symbols-outlined text-white opacity-0 group-hover:opacity-100 transition-opacity text-3xl">favorite</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Floating WhatsApp Button -->
+    <a aria-label="WhatsApp ile iletişime geç" class="fixed bottom-6 right-6 z-40 bg-primary hover:bg-primary-dark text-[#0e1b0e] p-4 rounded-full shadow-lg shadow-primary/30 transition-transform hover:scale-110 flex items-center justify-center group" href="#">
+        <span class="material-symbols-outlined text-3xl icon-filled">chat</span>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-[120px] transition-all duration-300 ease-in-out whitespace-nowrap text-sm font-bold pl-0 group-hover:pl-2">
+            WhatsApp
+        </span>
+    </a>
+    <!-- Footer -->
+    <footer class="bg-white border-t border-[#e7f3e7]">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-10 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div class="size-6 text-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-2xl icon-filled">nutrition</span>
+                </div>
+                <span class="text-[#0e1b0e] text-lg font-bold">Selen Tümkaya</span>
+            </div>
+            <div class="text-[#0e1b0e]/50 text-sm text-center md:text-right">
+                <p>© 2024 Selen Tümkaya Beslenme ve Diyet Danışmanlığı.</p>
+                <p class="mt-1">Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

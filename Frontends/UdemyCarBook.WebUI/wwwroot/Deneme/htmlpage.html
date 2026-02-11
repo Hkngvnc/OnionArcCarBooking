@@ -1,0 +1,367 @@
+﻿<!DOCTYPE html>
+<html class="light scroll-smooth" lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Selen Tümkaya - Diyetisyen</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Lora:wght@400;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19e619",
+                        "primary-dark": "#14b814",
+                        "background-light": "#fcfdfc", "background-dark": "#112111",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a2e1a",
+                        "text-main": "#0e1b0e",
+                        "text-muted": "#4e974e",
+                        "border-soft": "#e7f3e7",
+                    },
+                    fontFamily: {
+                        "display": ["Lora", "serif"], "body": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main font-body antialiased overflow-x-hidden">
+    <header class="sticky top-0 z-50 w-full border-b border-border-soft bg-background-light/95 backdrop-blur dark:bg-background-dark/95 dark:border-white/10">
+        <div class="px-4 sm:px-6 lg:px-40 flex h-16 sm:h-20 items-center justify-between mx-auto max-w-[1440px]">
+            <div class="flex items-center gap-3">
+                <a class="flex items-center gap-3 group select-none" href="#">
+                    <div class="relative flex items-center justify-center">
+                        <div class="text-primary dark:text-primary transition-transform group-hover:rotate-12 duration-500 ease-out">
+                            <span class="material-symbols-outlined !text-[2.5rem] font-light">eco</span>
+                        </div>
+                        <div class="absolute -right-1 -top-1 w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-[0.7rem] sm:text-[0.75rem] font-light text-text-muted uppercase tracking-[0.2em] mt-1 ml-px opacity-90">
+                            Diyetisyen
+                        </span>
+                        <h1 class="text-xl sm:text-2xl font-semibold leading-none text-text-main dark:text-white font-body tracking-tight group-hover:text-primary-dark dark:group-hover:text-primary transition-colors duration-300">
+                            Selen Tümkaya
+                        </h1>
+                    </div>
+                </a>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-200" href="#">Hakkımda</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-200" href="#services">Hizmetler</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-200" href="#process">Süreç</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-200" href="#contact">İletişim</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button class="hidden sm:flex items-center justify-center rounded-lg bg-primary hover:bg-primary-dark transition-colors h-10 px-5 text-sm font-bold text-black tracking-wide shadow-sm shadow-primary/20">
+                    <span class="truncate">Online Randevu Al</span>
+                </button>
+                <button class="md:hidden p-2 text-text-main dark:text-white">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="flex flex-col w-full">
+        <section class="relative w-full px-4 sm:px-6 lg:px-40 py-12 lg:py-20 max-w-[1440px] mx-auto">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-10 lg:gap-16">
+                <div class="flex flex-col gap-6 flex-1 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 self-center lg:self-start bg-primary/10 text-primary-dark px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                        <span class="material-symbols-outlined !text-sm">verified</span>
+                        Uzman Diyetisyen
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.1] text-text-main dark:text-white tracking-tight font-display">
+                        Sağlıklı Beslen, <br class="hidden lg:block" />
+                        <span class="text-primary-dark dark:text-primary">Dengeli Yaşa</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-text-muted dark:text-gray-300 max-w-lg mx-auto lg:mx-0">
+                        Bilimsel veriler ışığında, yaşam tarzınıza uygun, sürdürülebilir beslenme alışkanlıkları kazanarak hedeflerinize ulaşın.
+                    </p>
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mt-2">
+                        <button class="flex items-center justify-center rounded-lg bg-primary hover:bg-primary-dark transition-colors h-12 px-8 text-base font-bold text-black shadow-lg shadow-primary/20">
+                            Online Randevu Al
+                        </button>
+                        <button class="flex items-center justify-center rounded-lg bg-white border border-border-soft hover:bg-gray-50 transition-colors h-12 px-8 text-base font-bold text-text-main dark:bg-surface-dark dark:border-white/10 dark:text-white dark:hover:bg-white/5">
+                            İlk Görüşme
+                        </button>
+                    </div>
+                    <div class="flex items-center justify-center lg:justify-start gap-6 mt-6 pt-6 border-t border-border-soft dark:border-white/10">
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-bold text-text-main dark:text-white font-display">1000+</span>
+                            <span class="text-xs text-text-muted dark:text-gray-400">Mutlu Danışan</span>
+                        </div>
+                        <div class="w-px h-8 bg-border-soft dark:bg-white/10"></div>
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-bold text-text-main dark:text-white font-display">10+</span>
+                            <span class="text-xs text-text-muted dark:text-gray-400">Yıl Deneyim</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 w-full max-w-[600px] lg:max-w-none relative group">
+                    <div class="absolute inset-0 bg-primary/20 rounded-2xl transform rotate-3 transition-transform group-hover:rotate-6"></div>
+                    <div class="relative w-full aspect-[4/5] sm:aspect-square lg:aspect-[4/5] bg-gray-100 rounded-2xl overflow-hidden shadow-2xl bg-center bg-cover" data-alt="Friendly female dietitian smiling in a bright modern office with plants" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDRDtid-dAKcdiiXGbE-Wuyn0gSQAjNIqgIS5YdRMbywplCF-803Eg_Pxv552iGK-WKeFIcHlqajm3g-VDZ5pvvvXFWODJchmVF4ND0tPa5Lnn9-BuD6DLBNfTKweuKgNFlNX43TMadeNc7WT_MMA3HYSH-7MqUXrW90rKJPr0Hu8lnd02c_ZkUjoY_8rnDzJsC0yw2e14VSZPe-ZaBZO9G1Qj3dipDOVOdgfsPSHAUj5v9tYvd8FTtK_yJqPzZfJxw3ABd8Faw3kI');">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="w-full px-4 sm:px-6 lg:px-40 py-16 bg-white dark:bg-surface-dark border-y border-border-soft dark:border-white/10">
+            <div class="max-w-[960px] mx-auto">
+                <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                    <div class="w-32 h-32 md:w-48 md:h-48 flex-shrink-0">
+                        <div class="w-full h-full rounded-full bg-cover bg-center border-4 border-primary/20" data-alt="Headshot of Selen Tümkaya looking professional" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDvx6XdgT34ZHkZDXh5-BkNsif38M41fkwQ2g2WcFFCCL-FnLXCz-vA3vvK0lmyLrm0Mdto0wQnsJ5tOQ0qP-lyhKOhqulVGoOmiI_-AtOKLUgw23TDtNfWxWhE0QApBVclX89NIndvnG7Cg2gHfOYo7sr-coem-pz6UIkAefvCyxcgtcKT3GXWFNM_t-VNlWZ_V5G39dZa92H80xmMn_SW1vI3bpAFB4llSUQzJ4Ig8ec48vg-0iT3jP7y_gcNvvmbYMuGNilRF94');">
+                        </div>
+                    </div>
+                    <div class="flex flex-col text-center md:text-left gap-4">
+                        <h2 class="text-2xl md:text-3xl font-bold text-text-main dark:text-white font-display">Selen Tümkaya ile Tanışın</h2>
+                        <p class="text-text-muted dark:text-gray-300 text-lg leading-relaxed">
+                            "Beslenme sadece karın doyurmak değil, vücudumuza duyduğumuz saygıdır. Hacettepe Üniversitesi Beslenme ve Diyetetik bölümünden edindiğim uzmanlığımı, danışanlarımın hayatlarına sağlık ve mutluluk katmak için kullanıyorum."
+                        </p>
+                        <a class="text-primary-dark font-bold hover:underline inline-flex items-center justify-center md:justify-start gap-1 dark:text-primary" href="#">
+                            Hakkımda Daha Fazla
+                            <span class="material-symbols-outlined !text-lg">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="w-full px-4 sm:px-6 lg:px-40 py-16 lg:py-24 max-w-[1440px] mx-auto" id="services">
+            <div class="flex flex-col gap-3 mb-12 text-center">
+                <span class="text-primary-dark dark:text-primary font-bold text-sm uppercase tracking-widest">Neler Yapıyoruz?</span>
+                <h2 class="text-3xl md:text-4xl font-black text-text-main dark:text-white font-display">Hizmetlerimiz</h2>
+                <p class="text-text-muted dark:text-gray-400 max-w-2xl mx-auto">Size en uygun beslenme programını birlikte belirleyelim ve sağlıklı bir yaşama adım atalım.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group flex flex-col p-6 rounded-2xl bg-white dark:bg-surface-dark border border-border-soft dark:border-white/10 hover:border-primary/50 transition-all hover:shadow-lg hover:shadow-primary/5">
+                    <div class="size-14 rounded-xl bg-[#f0fdf0] dark:bg-primary/10 flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined !text-3xl">devices</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-main dark:text-white mb-2 font-display">Online Diyet</h3>
+                    <p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed mb-4 flex-grow">
+                        Dünyanın neresinde olursanız olun, size özel hazırlanan diyet listeleri ve haftalık takiplerle yanınızdayız.
+                    </p>
+                    <a class="text-text-main dark:text-white font-bold text-sm inline-flex items-center gap-1 group-hover:text-primary transition-colors" href="#">
+                        Detaylı Bilgi <span class="material-symbols-outlined !text-base">chevron_right</span>
+                    </a>
+                </div>
+                <div class="group flex flex-col p-6 rounded-2xl bg-white dark:bg-surface-dark border border-border-soft dark:border-white/10 hover:border-primary/50 transition-all hover:shadow-lg hover:shadow-primary/5">
+                    <div class="size-14 rounded-xl bg-[#f0fdf0] dark:bg-primary/10 flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined !text-3xl">co_present</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-main dark:text-white mb-2 font-display">Yüz Yüze Danışmanlık</h3>
+                    <p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed mb-4 flex-grow">
+                        Ofisimizde profesyonel vücut analizi cihazı ile ölçümlerinizi yapıyor, yüz yüze görüşmelerle motivasyonunuzu yüksek tutuyoruz.
+                    </p>
+                    <a class="text-text-main dark:text-white font-bold text-sm inline-flex items-center gap-1 group-hover:text-primary transition-colors" href="#">
+                        Detaylı Bilgi <span class="material-symbols-outlined !text-base">chevron_right</span>
+                    </a>
+                </div>
+                <div class="group flex flex-col p-6 rounded-2xl bg-white dark:bg-surface-dark border border-border-soft dark:border-white/10 hover:border-primary/50 transition-all hover:shadow-lg hover:shadow-primary/5">
+                    <div class="size-14 rounded-xl bg-[#f0fdf0] dark:bg-primary/10 flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined !text-3xl">business_center</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-main dark:text-white mb-2 font-display">Kurumsal Beslenme</h3>
+                    <p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed mb-4 flex-grow">
+                        Çalışanlarınızın sağlığını, enerjisini ve iş verimliliğini artıracak kurumsal beslenme danışmanlığı ve seminerler.
+                    </p>
+                    <a class="text-text-main dark:text-white font-bold text-sm inline-flex items-center gap-1 group-hover:text-primary transition-colors" href="#">
+                        Detaylı Bilgi <span class="material-symbols-outlined !text-base">chevron_right</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="w-full px-4 sm:px-6 lg:px-40 py-16 lg:py-24 bg-[#e7f3e7]/30 dark:bg-white/5 border-y border-border-soft dark:border-white/10" id="process">
+            <div class="max-w-[1440px] mx-auto">
+                <div class="flex flex-col md:flex-row gap-12 lg:gap-20 items-center">
+                    <div class="flex-1 flex flex-col gap-6">
+                        <h2 class="text-3xl md:text-4xl font-black text-text-main dark:text-white font-display">Süreç Nasıl İşliyor?</h2>
+                        <p class="text-text-muted dark:text-gray-300">
+                            Sağlıklı yaşama giden yolda sizi yalnız bırakmıyoruz. Adım adım hedeflerinize ulaşmanız için yanınızdayız.
+                        </p>
+                        <div class="flex flex-col gap-6 mt-4">
+                            <div class="flex gap-4">
+                                <div class="flex-shrink-0 size-10 rounded-full bg-primary text-black flex items-center justify-center font-bold font-display">1</div>
+                                <div>
+                                    <h4 class="text-lg font-bold text-text-main dark:text-white font-display">İletişim ve Randevu</h4>
+                                    <p class="text-sm text-text-muted dark:text-gray-400 mt-1">Web sitemizden veya telefonla bize ulaşarak size uygun randevuyu oluşturun.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="flex-shrink-0 size-10 rounded-full bg-white border border-primary text-primary-dark flex items-center justify-center font-bold dark:bg-transparent dark:text-primary font-display">2</div>
+                                <div>
+                                    <h4 class="text-lg font-bold text-text-main dark:text-white font-display">Analiz ve Planlama</h4>
+                                    <p class="text-sm text-text-muted dark:text-gray-400 mt-1">Yaşam tarzınız, beslenme alışkanlıklarınız ve vücut analiziniz doğrultusunda planınızı hazırlayalım.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="flex-shrink-0 size-10 rounded-full bg-white border border-primary text-primary-dark flex items-center justify-center font-bold dark:bg-transparent dark:text-primary font-display">3</div>
+                                <div>
+                                    <h4 class="text-lg font-bold text-text-main dark:text-white font-display">Takip ve Başarı</h4>
+                                    <p class="text-sm text-text-muted dark:text-gray-400 mt-1">Düzenli görüşmelerle ilerlemenizi takip edip, hedefinize ulaşana kadar motivasyonunuzu koruyalım.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-1 w-full">
+                        <div class="w-full aspect-video bg-gray-200 rounded-2xl overflow-hidden shadow-xl bg-center bg-cover" data-alt="Dietitian consulting with a patient in a modern office looking at a tablet" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDdZ_hDCRVtcMUj72WOQ8aDBbLyIO_Y3TPBnxDRF3qw2A7dxtYo06mems_aqG-ZypNc9_KUc0mH5JMO8m85yzx9u9MEDN5Qrht7n8VPhXeUFpOIrrbF6BT4ubMbK2x9BjhJYFTgdSEOoD4EZU65WuY9dgUsyDfpHU3MfWxF8rlIo_RtpEz0zgBSqPnvMcslgbEmtWMY-hajh0npi-Vz2BmabNzLeXUdgUKJKbIUZiux9zO-01bZnKKpkehO72E7AMwr2QLyp8OofGw');">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="w-full px-4 sm:px-6 lg:px-40 py-16 lg:py-24 max-w-[1440px] mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-black text-text-main dark:text-white font-display">Mutlu Danışanlar</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white dark:bg-surface-dark p-8 rounded-2xl shadow-sm border border-border-soft dark:border-white/10 flex flex-col gap-4">
+                    <div class="flex text-primary">
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                    </div>
+                    <p class="text-text-main dark:text-gray-300 italic">"Selen Hanım sayesinde aç kalmadan, keyifle kilo verdim. Enerjim hiç düşmedi, kendimi çok daha iyi hissediyorum."</p>
+                    <div class="flex items-center gap-3 mt-auto pt-4 border-t border-border-soft dark:border-white/10">
+                        <div class="size-10 rounded-full bg-gray-200 bg-cover bg-center" data-alt="Portrait of happy client Ayşe K." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQGkI2iGp-HqWQMN8L09URbMVoP6wa1CCyU9rhErXWkrKvX4mwGt0Z3rPnyjVSe35KqQ8sELBvqXeIXwUncNrnMPETarqnRens1_99cFAXstf92nYWTTZE2C-trMTvjIHdMOgya3yTKP6USthPMLDiWvBblJbbT4LjSswazLXMKCU3bkvqN1imynjgbtCrq31QYn593pn44A77Gg2mD3FNOkT2OmwH2E4v2cuH8onAq_gnpRNkc4i_d7mkKhtrT-zAHgQ1UuWPyCI');"></div>
+                        <div>
+                            <p class="text-sm font-bold text-text-main dark:text-white">Ayşe K.</p>
+                            <p class="text-xs text-text-muted">Online Diyet Danışanı</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white dark:bg-surface-dark p-8 rounded-2xl shadow-sm border border-border-soft dark:border-white/10 flex flex-col gap-4">
+                    <div class="flex text-primary">
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                    </div>
+                    <p class="text-text-main dark:text-gray-300 italic">"Ofis çalışanlarımız için verdiğiniz seminer çok verimliydi. Herkes beslenme çantalarını hazırlamaya başladı bile!"</p>
+                    <div class="flex items-center gap-3 mt-auto pt-4 border-t border-border-soft dark:border-white/10">
+                        <div class="size-10 rounded-full bg-gray-200 bg-cover bg-center" data-alt="Portrait of corporate client Mehmet Y." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcMRtiIzjnWEQm5JEQCc2Q4VVG2lsW69pJuUJVH65Tc1798E8sfA2GGIyNYf3Q0M_za-JEGpbq1fPKZ7U4lxVbSSzYozu4ifSauUEKSKyco5yBSbMuo_e5TMRUICR2J2pgRkhm8r3uq8y_6VWVekJbp66u3-JxfYRe4gh4_mup_SjI-j4P7c4RAo8pOXpkT0ivchmn_I-hFID5BkBhITSjhKsmxlFJKcODXi3wLJxu6BNndHrCdECASO9kz172TMVkYm7oyYtcsuI');"></div>
+                        <div>
+                            <p class="text-sm font-bold text-text-main dark:text-white">Mehmet Y.</p>
+                            <p class="text-xs text-text-muted">Tech Solutions HR</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white dark:bg-surface-dark p-8 rounded-2xl shadow-sm border border-border-soft dark:border-white/10 flex flex-col gap-4">
+                    <div class="flex text-primary">
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                        <span class="material-symbols-outlined !text-xl fill-current">star</span>
+                    </div>
+                    <p class="text-text-main dark:text-gray-300 italic">"Profesyonelliği ve güler yüzü ile süreci çok kolaylaştırdı. Hedefime ulaştım ve koruma dönemindeyim."</p>
+                    <div class="flex items-center gap-3 mt-auto pt-4 border-t border-border-soft dark:border-white/10">
+                        <div class="size-10 rounded-full bg-gray-200 bg-cover bg-center" data-alt="Portrait of happy client Zeynep T." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD8Tw1_k7HnJYyvLVMKkGCbWTEBgvtUdmCt2HdSyF4iwjY9YuD91snVHa-jDKUwZ06-vS5ZKXrDLYldYsp_2UTWRoMIR8sneHNmEI-MYjm4akdRT9n-EadCdwaq738vIM1ziW1GCicG_6aH_iTktm1yIxpjpWA006ii2lj5PK104PG9pt0448_83BDtUC4rNbQgS9bkcUq_rBo0A2xMWtPgp_-or0naPlSARgxcyZACa1HsLouHawLyqYtDK0iEXErkyYZNFqRe4Ls');"></div>
+                        <div>
+                            <p class="text-sm font-bold text-text-main dark:text-white">Zeynep T.</p>
+                            <p class="text-xs text-text-muted">Yüz Yüze Danışan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="w-full px-4 sm:px-6 lg:px-40 py-16">
+            <div class="max-w-[1440px] mx-auto bg-text-main dark:bg-primary/20 rounded-3xl p-8 md:p-16 flex flex-col items-center text-center gap-6 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none" style="background-image: radial-gradient(#19e619 1px, transparent 1px); background-size: 20px 20px;"></div>
+                <h2 class="text-3xl md:text-5xl font-black text-white dark:text-white relative z-10 font-display">Değişime Hazır Mısın?</h2>
+                <p class="text-gray-300 dark:text-gray-200 text-lg max-w-2xl relative z-10">Ertelemeyi bırakın, sağlığınız için bugün bir adım atın. İlk görüşmenizi planlamak için hemen iletişime geçin.</p>
+                <button class="mt-4 flex items-center justify-center rounded-lg bg-primary hover:bg-primary-dark transition-colors h-14 px-10 text-lg font-bold text-black relative z-10">
+                    Hemen Randevu Al
+                </button>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-white dark:bg-surface-dark border-t border-border-soft dark:border-white/10 pt-16 pb-8" id="contact">
+        <div class="px-4 sm:px-6 lg:px-40 max-w-[1440px] mx-auto">
+            <div class="flex flex-col lg:flex-row gap-12 lg:justify-between mb-12">
+                <div class="flex flex-col gap-4 max-w-xs">
+                    <div class="flex items-center gap-3 group select-none">
+                        <div class="relative flex items-center justify-center">
+                            <div class="text-primary dark:text-primary transition-transform group-hover:rotate-12 duration-500 ease-out">
+                                <span class="material-symbols-outlined !text-[2.25rem] font-light">eco</span>
+                            </div>
+                            <div class="absolute -right-1 -top-1 w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        </div>
+                        <div class="flex flex-col">
+                            <h4 class="text-lg font-semibold leading-none text-text-main dark:text-white font-body tracking-tight group-hover:text-primary-dark dark:group-hover:text-primary transition-colors duration-300">
+                                Selen Tümkaya
+                            </h4>
+                            <span class="text-[0.6rem] font-light text-text-muted uppercase tracking-[0.2em] mt-1 ml-px opacity-90">
+                                Diyetisyen
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-text-muted dark:text-gray-400 text-sm">
+                        Sağlıklı beslenme ve yaşam tarzı değişiklikleri konusunda uzman desteği.
+                    </p>
+                    <div class="flex gap-4 mt-2">
+                        <a class="size-8 flex items-center justify-center rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-colors text-text-main dark:bg-white/10 dark:text-white dark:hover:bg-primary" href="#">
+                            <svg class="size-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+                        </a>
+                        <a class="size-8 flex items-center justify-center rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-colors text-text-main dark:bg-white/10 dark:text-white dark:hover:bg-primary" href="#">
+                            <svg class="size-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-12 lg:gap-20">
+                    <div class="flex flex-col gap-4">
+                        <h4 class="font-bold text-text-main dark:text-white font-display">Hızlı Linkler</h4>
+                        <div class="flex flex-col gap-2">
+                            <a class="text-sm text-text-muted hover:text-primary dark:text-gray-400" href="#">Ana Sayfa</a>
+                            <a class="text-sm text-text-muted hover:text-primary dark:text-gray-400" href="#about">Hakkımda</a>
+                            <a class="text-sm text-text-muted hover:text-primary dark:text-gray-400" href="#services">Hizmetler</a>
+                            <a class="text-sm text-text-muted hover:text-primary dark:text-gray-400" href="#blog">Blog</a>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <h4 class="font-bold text-text-main dark:text-white font-display">İletişim</h4>
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start gap-2 text-sm text-text-muted dark:text-gray-400">
+                                <span class="material-symbols-outlined !text-lg text-primary">location_on</span>
+                                <span class="max-w-[200px]">Atatürk Bulvarı No:123, Çankaya, Ankara, Türkiye</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-text-muted dark:text-gray-400">
+                                <span class="material-symbols-outlined !text-lg text-primary">call</span>
+                                <span>+90 (312) 123 45 67</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-text-muted dark:text-gray-400">
+                                <span class="material-symbols-outlined !text-lg text-primary">mail</span>
+                                <span>info@selentumkaya.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-80 h-40 rounded-xl overflow-hidden bg-gray-200" data-location="Ankara, Turkey" style="https://lh3.googleusercontent.com/aida-public/AB6AXuC8i92f7vVT7z6PfYqVlmlB6iaI8zLHQuoCgoMkLCi_eSWwB3KLCcDWiePaC82pTyIZsxnk1KRuthXyqRu6b9UcmZ6ZSqrVtJDyuCi72SKh_n1D520w51bnJKK_De-QQy3xcX3Tpl66IV3LCFo8Jauh1eCz7nXbh-dn4B1eSOjJ7bALY-BmXLhXobIKc8dbPFRw6zr9K731qDPjrfzTuV4xdkKy7NVb2KpeOW1n6mwP46rBEvfcVu1L0pJ2bFWWMtJchTpLyLoxhx4">
+                    <iframe allowfullscreen="" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d195884.30043132638!2d32.62268156172081!3d39.903523298616785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d347d520732db1%3A0xbdc57b0c0842b8d!2sAnkara!5e0!3m2!1sen!2str!4v1709845000000!5m2!1sen!2str" style="border:0;" title="Map of Ankara" width="100%"></iframe>
+                </div>
+            </div>
+            <div class="border-t border-border-soft dark:border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-xs text-text-muted dark:text-gray-500">© 2024 Selen Tümkaya. Tüm hakları saklıdır.</p>
+                <div class="flex gap-6">
+                    <a class="text-xs text-text-muted hover:text-primary dark:text-gray-500" href="#">Gizlilik Politikası</a>
+                    <a class="text-xs text-text-muted hover:text-primary dark:text-gray-500" href="#">Kullanım Koşulları</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

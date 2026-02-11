@@ -1,0 +1,442 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Blog - Selen Tümkaya Dietitian</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#19e619",
+              "background-light": "#f8fcf8",
+              "background-dark": "#112111",
+              "text-main": "#0e1b0e",
+              "text-secondary": "#4e974e",
+              "card-light": "#ffffff",
+              "accent-green": "#e7f3e7",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"],
+              "body": ["Noto Sans", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.5rem",
+              "lg": "1rem",
+              "xl": "1.5rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main font-display antialiased selection:bg-primary/30">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 w-full border-b border-[#e7f3e7] bg-background-light/95 backdrop-blur-sm px-10 py-3 dark:border-white/10 dark:bg-background-dark/95">
+        <div class="mx-auto flex max-w-[1280px] items-center justify-between whitespace-nowrap">
+            <div class="flex items-center gap-4 text-text-main dark:text-white">
+                <div class="size-8 text-primary">
+                    <span class="material-symbols-outlined text-3xl">nutrition</span>
+                </div>
+                <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Selen Tümkaya Dietitian</h2>
+            </div>
+            <div class="hidden flex-1 justify-end gap-8 md:flex">
+                <nav class="flex items-center gap-9">
+                    <a class="text-sm font-medium leading-normal text-text-main hover:text-primary dark:text-gray-300 dark:hover:text-primary transition-colors" href="#">Home</a>
+                    <a class="text-sm font-medium leading-normal text-text-main hover:text-primary dark:text-gray-300 dark:hover:text-primary transition-colors" href="#">Services</a>
+                    <a class="text-sm font-bold leading-normal text-primary" href="#">Blog</a>
+                    <a class="text-sm font-medium leading-normal text-text-main hover:text-primary dark:text-gray-300 dark:hover:text-primary transition-colors" href="#">Contact</a>
+                </nav>
+                <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl bg-primary h-10 px-6 text-text-main text-sm font-bold leading-normal tracking-[0.015em] hover:bg-green-400 transition-colors shadow-sm hover:shadow-md">
+                    <span class="truncate">Book Consultation</span>
+                </button>
+            </div>
+            <!-- Mobile Menu Icon -->
+            <button class="flex md:hidden text-text-main dark:text-white">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </header>
+    <main class="flex flex-col min-h-screen">
+        <!-- Hero Section -->
+        <!--<section class="relative flex w-full flex-col overflow-hidden px-4 md:px-10 py-12 md:py-20">
+            <div class="mx-auto flex w-full max-w-[1280px] flex-col gap-10 md:flex-row md:items-center">
+                <div class="flex flex-col gap-6 md:w-1/2 lg:pr-10">
+                    <div class="flex flex-col gap-4 text-left">
+                        <span class="inline-block w-fit rounded-full bg-accent-green px-3 py-1 text-xs font-bold uppercase tracking-wider text-text-secondary dark:bg-white/10 dark:text-primary">
+                            Healthy Living Blog
+                        </span>
+                        <h1 class="text-4xl font-black leading-[1.1] tracking-[-0.033em] text-text-main dark:text-white md:text-5xl lg:text-6xl">
+                            Health &amp; Nutrition <span class="text-primary">Insights</span>
+                        </h1>
+                        <h2 class="text-lg font-medium leading-relaxed text-text-secondary dark:text-gray-400 max-w-xl">
+                            Discover the latest tips on healthy living, sustainable weight loss, and delicious recipes curated professionally by Selen Tümkaya.
+                        </h2>
+                    </div>-->
+                    <!-- Search Bar -->
+                    <!--<label class="flex flex-col h-14 w-full max-w-[480px] md:h-16 mt-4 shadow-sm hover:shadow-md transition-shadow rounded-xl">
+                        <div class="flex w-full flex-1 items-stretch rounded-xl bg-white dark:bg-white/5 border border-[#e7f3e7] dark:border-white/10 focus-within:border-primary/50 focus-within:ring-2 focus-within:ring-primary/20 transition-all overflow-hidden">
+                            <div class="flex items-center justify-center pl-4 text-text-secondary">
+                                <span class="material-symbols-outlined text-xl">search</span>
+                            </div>
+                            <input class="flex w-full min-w-0 flex-1 resize-none bg-transparent px-4 text-sm font-normal leading-normal text-text-main placeholder:text-text-secondary/70 focus:outline-none dark:text-white md:text-base" placeholder="Search articles, recipes..." />
+                            <div class="flex items-center justify-center pr-2">
+                                <button class="flex h-10 cursor-pointer items-center justify-center rounded-lg bg-primary px-6 text-sm font-bold text-text-main transition-colors hover:bg-green-400 md:h-12">
+                                    Search
+                                </button>
+                            </div>
+                        </div>
+                    </label>
+                </div>-->
+                <!-- Hero Image -->
+                <!--<div class="md:w-1/2 w-full mt-8 md:mt-0">
+                    <div class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-lg md:aspect-video lg:aspect-[16/10]">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 hover:scale-105" data-alt="Fresh healthy salad ingredients on a table with avocado and greens" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7GgH6wxcKirAdjKyb0IOaIp_z4m1eoNrW9sBsDNhCOsqsia-xxaX3CcnLlLWvwHaUph9xozCLQxdei4N7n4cSQ25u6fWE_IoLvYGGbSmxnzDie4_Xq-bv0KyB5gTRvCHM3xUYFR5IQvMLrDt-_8yQMh7M5PtbdjyX4O9a3vhSHToTXjJSaCSJSBdpeE1sZxri-i43yfrNypOI9I0P3t7UmAsVsbmENfjVhvUcNL1FgRylxrXAikQdkDvz5HkWIjC_8UfaS7xop-A");'>
+                        </div>-->
+                        <!-- Featured Badge -->
+                        <!--<div class="absolute left-4 top-4 rounded-lg bg-white/90 px-3 py-1.5 backdrop-blur-sm dark:bg-black/60">
+                            <p class="text-xs font-bold uppercase tracking-wide text-text-main dark:text-white">Featured</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>-->
+        <!-- Categories / Chips -->
+        <div class="w-full border-b border-[#e7f3e7] bg-white px-4 md:px-10 py-4 dark:border-white/5 dark:bg-background-dark">
+            <div class="mx-auto max-w-[1280px]">
+                <div class="no-scrollbar flex gap-3 overflow-x-auto pb-2 md:pb-0 md:flex-wrap">
+                    <button class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-primary px-5 transition-transform hover:scale-105 shadow-sm">
+                        <span class="text-sm font-bold leading-normal text-text-main">All Posts</span>
+                    </button>
+                    <button class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-accent-green px-5 transition-colors hover:bg-green-200 dark:bg-white/10 dark:hover:bg-white/20">
+                        <span class="text-sm font-medium leading-normal text-text-main dark:text-gray-200">Weight Loss</span>
+                    </button>
+                    <button class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-accent-green px-5 transition-colors hover:bg-green-200 dark:bg-white/10 dark:hover:bg-white/20">
+                        <span class="text-sm font-medium leading-normal text-text-main dark:text-gray-200">Healthy Recipes</span>
+                    </button>
+                    <button class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-accent-green px-5 transition-colors hover:bg-green-200 dark:bg-white/10 dark:hover:bg-white/20">
+                        <span class="text-sm font-medium leading-normal text-text-main dark:text-gray-200">Clinical Nutrition</span>
+                    </button>
+                    <button class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-accent-green px-5 transition-colors hover:bg-green-200 dark:bg-white/10 dark:hover:bg-white/20">
+                        <span class="text-sm font-medium leading-normal text-text-main dark:text-gray-200">Lifestyle</span>
+                    </button>
+                    <button class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-accent-green px-5 transition-colors hover:bg-green-200 dark:bg-white/10 dark:hover:bg-white/20">
+                        <span class="text-sm font-medium leading-normal text-text-main dark:text-gray-200">Supplements</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Main Content Area -->
+        <section class="flex-1 px-4 md:px-10 py-10 md:py-16">
+            <div class="mx-auto flex w-full max-w-[1280px] flex-col gap-12 lg:flex-row">
+                <!-- Articles Grid -->
+                <div class="flex flex-col gap-8 lg:w-2/3">
+                    <div class="flex items-center justify-between pb-2">
+                        <h2 class="text-2xl font-bold leading-tight tracking-tight text-text-main dark:text-white">Latest Articles</h2>
+                        <div class="flex gap-2">
+                            <button class="flex size-8 items-center justify-center rounded-full bg-accent-green text-text-main hover:bg-primary transition-colors dark:bg-white/10 dark:text-white">
+                                <span class="material-symbols-outlined text-lg">grid_view</span>
+                            </button>
+                            <button class="flex size-8 items-center justify-center rounded-full bg-transparent text-text-secondary hover:bg-accent-green hover:text-text-main transition-colors dark:text-gray-500">
+                                <span class="material-symbols-outlined text-lg">view_list</span>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Article Card 1 (Large / Featured Style) -->
+                    <article class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light shadow-sm transition-shadow hover:shadow-md dark:bg-white/5 border border-transparent dark:border-white/5">
+                        <div class="aspect-video w-full overflow-hidden sm:aspect-[2/1]">
+                            <div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Various healthy bowls of vegetable salads and grains" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCtg6HTq8lLQ4__WJyz0pjZPRoquiAX3IfCxWFrj9lZTf5V2nLF-AnReAYKCXmMfiIxPCDnk309pm6rhf21O8ourGcRLrSWxnMtP0nEqHJi69z-4_i-zIPizNYpbgXmrTbMLn5PTmvli42D1Xj7sp5PwJl6eOGki5XrI3SM1am85UQqZrvCmaC6kzqkwFoVv-AiClShs5_i5mWEL4rke4WuPz--UpBB0NObuAa7mhio6xHZTLyIDZ4db6EQEeSps2MLRV7PN22LWyk");'></div>
+                        </div>
+                        <div class="flex flex-col gap-3 p-6 sm:p-8">
+                            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-primary">
+                                <span>Clinical Nutrition</span>
+                                <span class="text-[8px]">•</span>
+                                <span>5 min read</span>
+                            </div>
+                            <h3 class="text-xl font-bold leading-tight text-text-main dark:text-white sm:text-2xl group-hover:text-primary transition-colors">
+                                <a class="after:absolute after:inset-0" href="#">5 Myths About Metabolism You Need to Stop Believing</a>
+                            </h3>
+                            <p class="text-base text-gray-600 dark:text-gray-400">
+                                Understanding how your metabolism actually works is the first step to sustainable weight management. We debunk the most common myths surrounding metabolic rates and dieting.
+                            </p>
+                            <div class="mt-4 flex items-center gap-2 font-bold text-primary">
+                                <span>Read Full Article</span>
+                                <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Secondary Grid -->
+                    <div class="grid gap-6 sm:grid-cols-2">
+                        <!-- Card 2 -->
+                        <article class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light shadow-sm transition-shadow hover:shadow-md dark:bg-white/5 border border-transparent dark:border-white/5">
+                            <div class="aspect-[3/2] w-full overflow-hidden">
+                                <div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Strawberry yogurt dessert with mint garnish" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDeEh26b_x0jUCa_rb4e03tRcZxEKox0a_4OcbkGRRDAVPNdgB4YgF3gCrYvw6fQ_29ef3vCJsw7eJ2sU9z3yaxZiYrRTYS0cpi1Eb-Gw4rNTBcfq_mnAQYQsNQ-uLQSEDpczAJ1eq5ZDqbajuzH8agFx7rkwnXHiVu2tCkWQWqrg4k8-rB7n-dJpuKXCZ9Uk021AC61_Yk7pgFDz7vyBF55lSoSLlj7D8BedeK9XXwqHEoAf4KIK23ZtW34yMIbhK0nAXFWucPM6Y");'></div>
+                            </div>
+                            <div class="flex flex-1 flex-col justify-between p-5">
+                                <div>
+                                    <div class="mb-2 text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-primary">
+                                        Recipes
+                                    </div>
+                                    <h3 class="mb-3 text-lg font-bold leading-snug text-text-main dark:text-white group-hover:text-primary transition-colors">
+                                        <a class="after:absolute after:inset-0" href="#">Guilt-Free Summer Desserts</a>
+                                    </h3>
+                                    <p class="mb-4 line-clamp-2 text-sm text-gray-600 dark:text-gray-400">
+                                        Satisfy your sweet tooth without compromising your health goals with these refined sugar-free recipes.
+                                    </p>
+                                </div>
+                                <div class="flex items-center gap-2 text-sm font-bold text-text-main dark:text-white">
+                                    <span>Read Recipe</span>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- Card 3 -->
+                        <article class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light shadow-sm transition-shadow hover:shadow-md dark:bg-white/5 border border-transparent dark:border-white/5">
+                            <div class="aspect-[3/2] w-full overflow-hidden">
+                                <div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Woman jogging outdoors in a park setting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGhKuBo8gDAu5JX7VzhAljfHOkKF7QoWJNX6aLzBJMVC8B7v4h5oAtm6WN9qga6ez9DlUwMV1vRrmn5rjDeZVyBzry9fV07eqYsitG-r8VNJX_0wOqU1qWuDmgevGDTvd13Ny2BvgwUrx0BRXt66VcT4wZbDeoeI9eCHZa7jinIvHHRkJOz_opjE5OkgT5SWzR1mx8GcYmdZLQA96aknQpcuoO-c3lP2V1ZYMeCLiDOCDdx_HT9iD6EFaeT-hnWCjYWarrfPTD9c4");'></div>
+                            </div>
+                            <div class="flex flex-1 flex-col justify-between p-5">
+                                <div>
+                                    <div class="mb-2 text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-primary">
+                                        Lifestyle
+                                    </div>
+                                    <h3 class="mb-3 text-lg font-bold leading-snug text-text-main dark:text-white group-hover:text-primary transition-colors">
+                                        <a class="after:absolute after:inset-0" href="#">Integrating Activity into a Busy Schedule</a>
+                                    </h3>
+                                    <p class="mb-4 line-clamp-2 text-sm text-gray-600 dark:text-gray-400">
+                                        Practical tips for professionals to keep moving, even when desk-bound for 8 hours a day.
+                                    </p>
+                                </div>
+                                <div class="flex items-center gap-2 text-sm font-bold text-text-main dark:text-white">
+                                    <span>Read More</span>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- Card 4 -->
+                        <article class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light shadow-sm transition-shadow hover:shadow-md dark:bg-white/5 border border-transparent dark:border-white/5">
+                            <div class="aspect-[3/2] w-full overflow-hidden">
+                                <div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Glass of water with lemon slices" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBvhU-w2NThE6paSgRqTVujjw31DOk0WN0RGq-LHcqAD11-OovGd7ZHijEHQseZ04mA7fWmjjUSauwyysss59Rwr9TRfaYv6TUUtslrRTf1QVaD_rHAoXsVmhucYHGCTz0fBZhlPGrfImz4ijgeVx7wwGXUo8Ng4V1FHWrPIPITx_8HPHdVajkoc7iJlzqjQLoxRp4nHJHMY6QwOtJ6NPK9GoqRUDu7bLeXbcaSF4pss9tr2ApGWQa0U_ixVKfbLyX4bwXEEehsBuU");'></div>
+                            </div>
+                            <div class="flex flex-1 flex-col justify-between p-5">
+                                <div>
+                                    <div class="mb-2 text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-primary">
+                                        Wellness
+                                    </div>
+                                    <h3 class="mb-3 text-lg font-bold leading-snug text-text-main dark:text-white group-hover:text-primary transition-colors">
+                                        <a class="after:absolute after:inset-0" href="#">Hydration Hacks for Clear Skin</a>
+                                    </h3>
+                                    <p class="mb-4 line-clamp-2 text-sm text-gray-600 dark:text-gray-400">
+                                        Water is your best friend. Learn how proper hydration impacts your skin elasticity and glow.
+                                    </p>
+                                </div>
+                                <div class="flex items-center gap-2 text-sm font-bold text-text-main dark:text-white">
+                                    <span>Read More</span>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- Card 5 -->
+                        <article class="group relative flex flex-col overflow-hidden rounded-2xl bg-card-light shadow-sm transition-shadow hover:shadow-md dark:bg-white/5 border border-transparent dark:border-white/5">
+                            <div class="aspect-[3/2] w-full overflow-hidden">
+                                <div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Healthy bowl of salad with quinoa and vegetables" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCHJBQ_rcuFx6SbkTIOI_s2e3sXG6rqCHDEnSJkcY8VZ_eXMaVcTDIKLuwXJaXacVn6OveQNq34E16BVepUUvQZlFG8H35D9AQACvhqVl3f1cVcoH6c6bV91WJ2XxGVQhp4ODIfq_zYptuzGsvepzRBlnYcVbj3s3FV87TpITnYEaibx_Kv3suqJ1KFf3XNOuIJlL8m9DTHQi4sFc0hYFnvvGJaCHh99TlabZEHa8LM-rn6vd_BLyn08sLb3llCsOfH64OAwpIrRDs");'></div>
+                            </div>
+                            <div class="flex flex-1 flex-col justify-between p-5">
+                                <div>
+                                    <div class="mb-2 text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-primary">
+                                        Weight Loss
+                                    </div>
+                                    <h3 class="mb-3 text-lg font-bold leading-snug text-text-main dark:text-white group-hover:text-primary transition-colors">
+                                        <a class="after:absolute after:inset-0" href="#">Portion Control Without Hunger</a>
+                                    </h3>
+                                    <p class="mb-4 line-clamp-2 text-sm text-gray-600 dark:text-gray-400">
+                                        Feel full while eating less. Strategies for caloric density and mindful eating practices.
+                                    </p>
+                                </div>
+                                <div class="flex items-center gap-2 text-sm font-bold text-text-main dark:text-white">
+                                    <span>Read More</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Pagination -->
+                    <div class="mt-8 flex justify-center">
+                        <div class="flex gap-2">
+                            <button class="flex size-10 items-center justify-center rounded-xl bg-accent-green text-text-main hover:bg-green-200 disabled:opacity-50 dark:bg-white/10 dark:text-white">
+                                <span class="material-symbols-outlined">chevron_left</span>
+                            </button>
+                            <button class="flex size-10 items-center justify-center rounded-xl bg-primary text-text-main font-bold">1</button>
+                            <button class="flex size-10 items-center justify-center rounded-xl bg-transparent text-text-main hover:bg-accent-green dark:text-white dark:hover:bg-white/10">2</button>
+                            <button class="flex size-10 items-center justify-center rounded-xl bg-transparent text-text-main hover:bg-accent-green dark:text-white dark:hover:bg-white/10">3</button>
+                            <button class="flex size-10 items-center justify-center rounded-xl bg-accent-green text-text-main hover:bg-green-200 dark:bg-white/10 dark:text-white">
+                                <span class="material-symbols-outlined">chevron_right</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sidebar -->
+                <aside class="flex flex-col gap-8 lg:w-1/3">
+                    <!-- About Widget -->
+                    <div class="rounded-2xl bg-white p-6 shadow-sm dark:bg-white/5 border border-[#e7f3e7] dark:border-white/5">
+                        <div class="mb-4 flex flex-col items-center gap-4 text-center">
+                            <div class="size-24 overflow-hidden rounded-full border-4 border-[#e7f3e7] dark:border-white/10">
+                                <div class="h-full w-full bg-cover bg-center" data-alt="Portrait of Selen Tümkaya dietitian smiling professionally" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzmRyuGI9h_GqpN24nT9-vIIAfM_gG3ovUdBg1Perzn59Vz0Trs9nFd3UJk46PUdv9k8jOnAu1mg1YSM8F1XaWkZ1-whm0MOzK6xpe7C33AeVMUZRsiRU3PRDhq8PqvUx19jjNcN-KwWUS2wliv-00qL2OpvHBUrZBZACEpcN_4buxErpXB3DOJhA58CMXsphm5K3StQafFPeNtsOtdReUCOq52GiuZ_m1VcUbpCjW_wmGZr0CGYpTdwcVWzqNnCSHXSGtFagUfu0");'></div>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-text-main dark:text-white">Selen Tümkaya</h3>
+                                <p class="text-xs font-bold uppercase tracking-wide text-text-secondary dark:text-primary">Registered Dietitian</p>
+                            </div>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">
+                                Passionate about transforming lives through nutrition. My goal is to make healthy eating accessible, enjoyable, and sustainable for everyone.
+                            </p>
+                            <a class="w-full rounded-xl bg-accent-green py-3 text-sm font-bold text-text-secondary transition-colors hover:bg-green-200 dark:bg-white/10 dark:text-white dark:hover:bg-white/20" href="#">
+                                View Profile
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Trending Widget -->
+                    <div class="rounded-2xl bg-white p-6 shadow-sm dark:bg-white/5 border border-[#e7f3e7] dark:border-white/5">
+                        <h3 class="mb-4 text-lg font-bold text-text-main dark:text-white">Trending Now</h3>
+                        <div class="flex flex-col gap-4">
+                            <a class="group flex gap-3" href="#">
+                                <div class="size-16 shrink-0 overflow-hidden rounded-lg bg-gray-100">
+                                    <div class="h-full w-full bg-cover bg-center transition-transform group-hover:scale-110" data-alt="Overhead view of various healthy food ingredients" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDonQxi9J6h8C77e2yaD01pH3tkAS8gM0CWRA4f9HLwI7Qe5-w0B-MV7NvgNgZ8mcbO575o8RiLZn1ZT_Jxe-aNZpWUtMKi500de2hhYGxhOQu0XlS2-Y9eGm7zODKXgFPMog4RflYNwueWEm1byilecv-96EEkLSge00ersjqcG_wx71zUf-3pICozivqGoW8se8v8VJUe-Y6hOwn_T70WvqEjZs7P3qTqELrENZdLeHHoPWSsbLK6_DCiEkTrKDvGnD59RSfKLWM");'></div>
+                                </div>
+                                <div class="flex flex-col justify-center gap-1">
+                                    <h4 class="text-sm font-bold leading-snug text-text-main group-hover:text-primary dark:text-white">The Ultimate Guide to Meal Prepping</h4>
+                                    <span class="text-xs text-gray-500">Oct 12 • 6 min read</span>
+                                </div>
+                            </a>
+                            <a class="group flex gap-3" href="#">
+                                <div class="size-16 shrink-0 overflow-hidden rounded-lg bg-gray-100">
+                                    <div class="h-full w-full bg-cover bg-center transition-transform group-hover:scale-110" data-alt="Person holding a glass of green smoothie" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAO65jc0fN7cIwYYOO8YtSk9NSh6_276D96jN3dF0jIco7PDvqpU6sXHv2X2G3hpHSc8h09tD0CMC4jGxPUMFZioU0EcUEM0lz7yEJqyKl4-JH7psx--jZCI3dcKAzcK7vEVRfpRSUF8Gfp-X9B-phbW7lOEMDWKJlFd3Nxz9x5msbZpwunSJT2cj-K3xRpcdOJHJw9-MqW7B9ITpCp0yk3tsoHJxxwNdSieBpp4Y3jjmIR7I9W_UlqX4Ye9Gw8qKXAvf1zxcvdXLc");'></div>
+                                </div>
+                                <div class="flex flex-col justify-center gap-1">
+                                    <h4 class="text-sm font-bold leading-snug text-text-main group-hover:text-primary dark:text-white">Green Smoothies: Detox or Myth?</h4>
+                                    <span class="text-xs text-gray-500">Sep 28 • 4 min read</span>
+                                </div>
+                            </a>
+                            <a class="group flex gap-3" href="#">
+                                <div class="size-16 shrink-0 overflow-hidden rounded-lg bg-gray-100">
+                                    <div class="h-full w-full bg-cover bg-center transition-transform group-hover:scale-110" data-alt="Dumbbells and water bottle on a gym floor" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDilmX1aZmkxkGkWrNfv-pLHoAzaMSbrZ-yl31tm-e_KsxzA0ECnrS9DuO2cYPz0TFL1LpDKD_WmAuwXn6w-8KLEzqJP5Eqm1MHskZo4-qE1D_9_krkPsnjWV7iBykxnmWEK7GzDm7H0dENVRGoowAOw0w573_SDSnGpoF5Valpy8RzFGe2pESsl527Xzg7BY8Wv4z0UPPaBaqPg1NEd3Slas3w0re8qYRlTFlrQPsTlLtcNGYSzYsqF8cRFOF5KoVkvIKhDsIYNMk");'></div>
+                                </div>
+                                <div class="flex flex-col justify-center gap-1">
+                                    <h4 class="text-sm font-bold leading-snug text-text-main group-hover:text-primary dark:text-white">Post-Workout Recovery Foods</h4>
+                                    <span class="text-xs text-gray-500">Sep 15 • 5 min read</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Newsletter Widget -->
+                    <div class="rounded-2xl bg-[#0e1b0e] p-6 text-white shadow-sm dark:bg-white/5 relative overflow-hidden">
+                        <div class="relative z-10 flex flex-col gap-4">
+                            <div class="flex items-center gap-2 text-primary">
+                                <span class="material-symbols-outlined">mail</span>
+                                <span class="text-xs font-bold uppercase tracking-wider">Newsletter</span>
+                            </div>
+                            <h3 class="text-xl font-bold">Join the Healthy Living Community</h3>
+                            <p class="text-sm text-gray-300">Get weekly nutrition tips, exclusive recipes, and clinic updates directly to your inbox.</p>
+                            <div class="flex flex-col gap-2">
+                                <input class="w-full rounded-xl border-none bg-white/10 px-4 py-3 text-sm text-white placeholder:text-gray-400 focus:ring-2 focus:ring-primary" placeholder="Your email address" type="email" />
+                                <button class="w-full rounded-xl bg-primary py-3 text-sm font-bold text-text-main hover:bg-green-400 transition-colors">Subscribe</button>
+                            </div>
+                            <p class="text-xs text-gray-500">No spam, unsubscribe anytime.</p>
+                        </div>
+                        <!-- Abstract Pattern -->
+                        <div class="absolute -right-10 -top-10 size-40 rounded-full bg-primary/10 blur-3xl"></div>
+                        <div class="absolute -bottom-10 -left-10 size-40 rounded-full bg-primary/5 blur-3xl"></div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="bg-[#f0f9f0] px-4 md:px-10 py-16 dark:bg-white/5">
+            <div class="mx-auto flex max-w-4xl flex-col items-center gap-6 text-center">
+                <h2 class="text-3xl font-black leading-tight tracking-[-0.033em] text-text-main dark:text-white md:text-4xl">
+                    Ready to Transform Your Health?
+                </h2>
+                <p class="max-w-xl text-lg text-gray-600 dark:text-gray-300">
+                    Book a one-on-one consultation with Selen Tümkaya to create a personalized nutrition plan tailored to your lifestyle and goals.
+                </p>
+                <div class="flex flex-col gap-4 sm:flex-row">
+                    <button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl bg-primary px-8 py-3 text-base font-bold text-text-main shadow-md transition-all hover:-translate-y-0.5 hover:shadow-lg">
+                        Book Appointment
+                    </button>
+                    <button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl bg-white border border-[#e7f3e7] px-8 py-3 text-base font-bold text-text-main shadow-sm transition-all hover:bg-gray-50 dark:bg-white/10 dark:border-white/10 dark:text-white dark:hover:bg-white/20">
+                        View Services
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer class="border-t border-[#e7f3e7] bg-white px-10 py-12 dark:border-white/10 dark:bg-background-dark">
+            <div class="mx-auto flex max-w-[1280px] flex-col gap-8">
+                <div class="flex flex-col justify-between gap-8 md:flex-row">
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center gap-2 text-text-main dark:text-white">
+                            <span class="material-symbols-outlined text-primary text-2xl">nutrition</span>
+                            <span class="text-lg font-bold">Selen Tümkaya</span>
+                        </div>
+                        <p class="max-w-xs text-sm text-gray-500">
+                            Professional dietitian providing personalized nutrition counseling and weight management strategies.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-12 sm:flex-nowrap">
+                        <div class="flex flex-col gap-4">
+                            <h4 class="text-sm font-bold uppercase text-text-main dark:text-white">Navigation</h4>
+                            <div class="flex flex-col gap-2">
+                                <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Home</a>
+                                <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Services</a>
+                                <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Blog</a>
+                                <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Contact</a>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <h4 class="text-sm font-bold uppercase text-text-main dark:text-white">Categories</h4>
+                            <div class="flex flex-col gap-2">
+                                <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Weight Loss</a>
+                                <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Recipes</a>
+                                <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Clinical Nutrition</a>
+                                <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Lifestyle</a>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <h4 class="text-sm font-bold uppercase text-text-main dark:text-white">Contact</h4>
+                            <div class="flex flex-col gap-2">
+                                <a class="flex items-center gap-2 text-sm text-gray-500 hover:text-primary transition-colors" href="#">
+                                    <span class="material-symbols-outlined text-base">location_on</span>
+                                    Istanbul, Turkey
+                                </a>
+                                <a class="flex items-center gap-2 text-sm text-gray-500 hover:text-primary transition-colors" href="#">
+                                    <span class="material-symbols-outlined text-base">mail</span>
+                                    info@selentumkaya.com
+                                </a>
+                                <a class="flex items-center gap-2 text-sm text-gray-500 hover:text-primary transition-colors" href="#">
+                                    <span class="material-symbols-outlined text-base">call</span>
+                                    +90 555 123 45 67
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center justify-between border-t border-[#e7f3e7] pt-8 dark:border-white/10 sm:flex-row">
+                    <p class="text-xs text-gray-400">© 2023 Selen Tümkaya Dietitian. All rights reserved.</p>
+                    <div class="mt-4 flex gap-4 sm:mt-0">
+                        <a class="flex size-8 items-center justify-center rounded-full bg-accent-green text-text-main hover:bg-primary transition-colors dark:bg-white/10 dark:text-white" href="#">
+                            <svg aria-hidden="true" class="size-4" fill="currentColor" viewbox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path></svg>
+                        </a>
+                        <a class="flex size-8 items-center justify-center rounded-full bg-accent-green text-text-main hover:bg-primary transition-colors dark:bg-white/10 dark:text-white" href="#">
+                            <svg aria-hidden="true" class="size-4" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.407-.06 4.123-.06h.08v.001zm0 2.16c-2.643 0-2.974.012-4.026.06-.978.049-1.504.228-1.856.365-.466.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.351-.316.877-.365 1.856-.048 1.052-.06 1.383-.06 4.026 0 2.643.012 2.974.06 4.026.049.978.228 1.504.365 1.856.182.466.399.8.748 1.15.35.35.683.566 1.15.748.351.137.877.316 1.856.365 1.052.048 1.383.06 4.026.06 2.643 0 2.974-.012 4.026-.06.978-.049 1.504-.228 1.856-.365.466-.182.8-.399 1.15-.748.35-.35.566-.683.748-1.15.137-.351.316-.877.365-1.856.048-1.052.06-1.383.06-4.026 0-2.643-.012-2.974-.06-4.026-.049-.978-.228-1.504-.365-1.856-.182-.466-.399-.8-.748-1.15-.35-.35-.683-.566-1.15-.748-.351-.137-.877-.316-1.856-.365-1.052-.048-1.383-.06-4.026-.06zM12.315 7.14a4.908 4.908 0 110 9.816 4.908 4.908 0 010-9.816zm0 2.16a2.748 2.748 0 100 5.496 2.748 2.748 0 000-5.496zM17.49 5.37a1.44 1.44 0 110 2.88 1.44 1.44 0 010-2.88z" fill-rule="evenodd"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+﻿@model CreateFeatureDto
+@{
+    ViewData["Title"] = "CreateFeature";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+
+
+<div class="page-content">
+    <div class="container-fluid">
+
+        <!-- start page title -->
+        <div class="row">
+            <div class="col-xl-12">
+                <div class="card">
+                    <div class="card-body">
+
+
+                        <h4 class="card-title">Yeni Araç Özelliği Girişi</h4>
+                        <p class="card-subtitle mb-4">Araç ile ilgili özellikleri eksisiz doldurmanız önemlidir.Veri girişlerinden sonra kaydete basınız.</p>
+
+                        <form method="post">
+                           
+                            <div class="form-group">
+                                <label for="exampleInputModel">Özellik Adı</label>
+                                <input type="text" class="form-control" id="exampleInputModel" asp-for="Name" placeholder="Özellik Adı Girişi Yapınız">
+                            </div>
+                           
+
+
+
+                            <button type="submit" class="btn btn-primary waves-effect waves-light">Özelliği Kaydet</button>
+                        </form>
+
+                    </div> <!-- end card-body-->
+                </div>
+
+            </div>
+            <!-- end card-body-->
+        </div>
+        <!-- end card -->
+
+    </div>
+    <!-- end col -->
+    <!-- end col -->
+</div>
+<!-- end page title -->
